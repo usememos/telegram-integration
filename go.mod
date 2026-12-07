@@ -3,7 +3,7 @@ module github.com/usememos/memogram
 go 1.27.4
 
 require (
-	github.com/go-telegram/bot v1.31.0
+	github.com/go-telegram/bot v1.31.1
 	github.com/joho/godotenv v1.5.1
 	github.com/oapi-codegen/runtime v1.9.1
 	go.yaml.in/yaml/v3 v3.0.6
